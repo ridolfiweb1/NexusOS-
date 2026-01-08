@@ -1,0 +1,7 @@
+{
+  "name": "NexusOS - The 2026 SaaS Benchmark",
+  "description": "An experimental, neo-futuristic landing page featuring advanced UI/UX, scrollytelling, and technical excellence designed for the elite of software engineering and design.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
